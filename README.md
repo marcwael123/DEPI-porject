@@ -69,7 +69,7 @@ This project focuses on transitioning from manual vulnerability management to **
 The following documents are located in the `/docs` folder:
 * `Tool Configuration Documentation`
 * `Assessment Scope Document`
-* =`Vulnerability Scan Report (JSON/PDF)`
+* `Vulnerability Scan Report (JSON/PDF)`
 * `Initial Analysis Document`
 * `Prioritization Report`
 * `Remediation Plan`
