@@ -1,4 +1,4 @@
-# AutoRemediate AI: Project 7 - Vulnerability Assessment and Remediation Plan
+# AutoRemediate AI: Project - Vulnerability Assessment and Remediation Plan
 
 ## 📌 Project Overview
 This project focuses on transitioning from manual vulnerability management to **Autonomous Incident Response**. Instead of just identifying security weaknesses, we have developed a Python-based orchestrator that interacts with the **Nessus API** to automatically remediate critical vulnerabilities on a target system (**Metasploitable 2**) via secure SSH scripts.
